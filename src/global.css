@@ -1,0 +1,54 @@
+/* Ocean Animation */
+@keyframes oceanMove {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.bg-ocean {
+    background-image: url('/assets/organs/waves.jpg');
+    background-size: 200% auto;
+    background-repeat: no-repeat;
+    animation: oceanMove 20s linear infinite;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up {
+    animation: fadeUp 1s ease-out forwards;
+}
+
+
+
+.menu-card {
+    animation: fadeScale 0.8s ease-out forwards;
+    opacity: 0;
+    transform: scale(0.9);
+}
+
+@keyframes fadeScale {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
